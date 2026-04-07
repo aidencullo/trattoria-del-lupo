@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trattoria del Lupo — Rustic Italian</title>
+<style>
+  :root {
+    --bg: #1a1410;
+    --cream: #f4ead5;
+    --gold: #c9a961;
+    --red: #8b2e2e;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--bg);
+    color: var(--cream);
+    line-height: 1.6;
+  }
+  header {
+    min-height: 70vh;
+    background: linear-gradient(rgba(26,20,16,0.65), rgba(26,20,16,0.85)),
+      url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+  }
+  header h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-style: italic;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+  header p.tag {
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--cream);
+  }
+  nav {
+    background: #0f0b08;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid var(--gold);
+    z-index: 10;
+  }
+  nav a {
+    color: var(--cream);
+    margin: 0 1.2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+  }
+  nav a:hover { color: var(--gold); }
+  section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+  }
+  section h2 {
+    font-size: 2.5rem;
+    font-style: italic;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .menu-grid {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .dish {
+    border-bottom: 1px dashed rgba(201, 169, 97, 0.3);
+    padding-bottom: 1rem;
+  }
+  .dish-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+  }
+  .dish-head h3 {
+    color: var(--cream);
+    font-size: 1.2rem;
+  }
+  .dish-head .price {
+    color: var(--gold);
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .dish p {
+    font-size: 0.95rem;
+    opacity: 0.8;
+    font-style: italic;
+    margin-top: 0.3rem;
+  }
+  .about {
+    text-align: center;
+    font-size: 1.1rem;
+  }
+  .about p { margin-bottom: 1rem; }
+  .info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    text-align: center;
+  }
+  .info div h4 {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  footer {
+    background: #0f0b08;
+    padding: 2rem;
+    text-align: center;
+    border-top: 1px solid var(--gold);
+    color: rgba(244, 234, 213, 0.6);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Trattoria del Lupo</h1>
+  <p class="tag">Rustic Italian · Est. 1978</p>
+</header>
+
+<nav>
+  <a href="#menu">Menu</a>
+  <a href="#about">About</a>
+  <a href="#visit">Visit</a>
+</nav>
+
+<section id="menu">
+  <h2>Il Menu</h2>
+  <div class="menu-grid">
+    <div class="dish">
+      <div class="dish-head"><h3>Burrata di Puglia</h3><span class="price">$16</span></div>
+      <p>Creamy burrata, heirloom tomatoes, basil oil, grilled sourdough</p>
+    </div>
+    <div class="dish">
+      <div class="dish-head"><h3>Tagliatelle al Ragù</h3><span class="price">$24</span></div>
+      <p>Hand-cut pasta, slow-braised beef and pork, parmigiano-reggiano</p>
+    </div>
+    <div class="dish">
+      <div class="dish-head"><h3>Risotto ai Funghi</h3><span class="price">$22</span></div>
+      <p>Carnaroli rice, wild mushrooms, truffle butter, aged pecorino</p>
+    </div>
+    <div class="dish">
+      <div class="dish-head"><h3>Branzino al Forno</h3><span class="price">$34</span></div>
+      <p>Whole roasted sea bass, lemon, capers, rosemary potatoes</p>
+    </div>
+    <div class="dish">
+      <div class="dish-head"><h3>Bistecca Fiorentina</h3><span class="price">$58</span></div>
+      <p>Dry-aged T-bone for two, olive oil, sea salt, arugula</p>
+    </div>
+    <div class="dish">
+      <div class="dish-head"><h3>Tiramisù della Nonna</h3><span class="price">$12</span></div>
+      <p>Espresso-soaked savoiardi, mascarpone, cocoa — grandmother's recipe</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>La Nostra Storia</h2>
+  <p>Since 1978, our family has served the food of our grandmother's village in Emilia-Romagna. Every pasta is rolled by hand. Every sauce simmers all day. Nothing is rushed.</p>
+  <p>Come hungry. Stay late. Drink wine.</p>
+</section>
+
+<section id="visit">
+  <h2>Find Us</h2>
+  <div class="info">
+    <div>
+      <h4>Address</h4>
+      <p>412 Vine Street<br>North End, Boston</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p>Tue–Sun · 5pm–11pm<br>Closed Mondays</p>
+    </div>
+    <div>
+      <h4>Reservations</h4>
+      <p>(617) 555-0142<br>hello@lupo.fake</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Trattoria del Lupo · This is a fictional restaurant
+</footer>
+
+</body>
+</html>
